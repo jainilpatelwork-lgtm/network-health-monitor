@@ -1,0 +1,9 @@
+{
+  "interval_seconds": 30,
+  "failure_threshold": 3,
+  "targets": [
+    {"name": "Google DNS", "type": "ping", "host": "8.8.8.8"},
+    {"name": "Cloudflare DNS", "type": "tcp", "host": "1.1.1.1", "port": 53},
+    {"name": "GitHub HTTPS", "type": "tcp", "host": "github.com", "port": 443}
+  ]
+}
