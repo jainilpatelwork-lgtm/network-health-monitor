@@ -1,5 +1,7 @@
 # Network Health Monitor
 
+[![CI](https://github.com/jainilpatelwork-lgtm/network-health-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/jainilpatelwork-lgtm/network-health-monitor/actions/workflows/ci.yml)
+
 A lightweight Python tool that checks hosts with ping and TCP, logs failures, and sends an alert when a target goes down or recovers.
 
 ## Why
