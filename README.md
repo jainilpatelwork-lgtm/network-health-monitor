@@ -38,3 +38,8 @@ Rebuild the Docker image after editing.
 - Check targets in parallel
 - Record latency
 - Export Prometheus metrics
+
+## Example: outage detection
+Test with an unreachable address (`192.0.2.1`) and a threshold of 3:
+
+The alert fires once, not on every failed check.
