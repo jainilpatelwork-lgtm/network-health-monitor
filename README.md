@@ -42,4 +42,10 @@ Rebuild the Docker image after editing.
 ## Example: outage detection
 Test with an unreachable address (`192.0.2.1`) and a threshold of 3:
 
+    2026-12-08 21:16:47 INFO Fake Router FAIL
+    2026-12-08 21:16:55 INFO Fake Router FAIL
+    2026-12-08 21:17:03 INFO Fake Router FAIL
+    2026-12-08 21:17:03 WARNING DOWN: Fake Router (192.0.2.1)
+    2026-12-08 21:17:12 INFO Fake Router FAIL
+
 The alert fires once, not on every failed check.
