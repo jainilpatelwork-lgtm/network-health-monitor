@@ -8,6 +8,7 @@ import socket
 import subprocess
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 log = logging.getLogger("monitor")
 
@@ -93,8 +94,9 @@ def main():
     monitor = Monitor(config.get("failure_threshold", 3))
 
     while True:
-        for target in config["targets"]:
-            is_up = run_check(target)
+        with ThreadPoolExecutor() as pool:
+            results = list(pool.map(run_check, config["targets"]))
+        for target, is_up in zip(config["targets"], results):
             log.info("%s %s", target["name"], "UP" if is_up else "FAIL")
             event = monitor.record(target["name"], is_up)
             if event:

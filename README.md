@@ -35,7 +35,6 @@ Rebuild the Docker image after editing.
     python -m unittest discover -s tests -t .
 
 ## Possible improvements
-- Check targets in parallel
 - Record latency
 - Export Prometheus metrics
 
